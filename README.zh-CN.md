@@ -13,7 +13,7 @@
 
 ---
 
-一组用于查询天气数据的 AI 代理技能。为 [Claude Code](https://claude.com/claude-code) 构建，兼容 [ClawhHub](https://clawhub.ai)。
+一组用于查询天气数据的 AI 代理技能。为 [Claude Code](https://claude.com/claude-code) 构建，兼容 [ClawHub](https://clawhub.ai)。
 
 明气（KnowAir）底层使用[彩云天气 API](https://caiyunapp.com) 提供全球天气数据，中国地区覆盖最佳。基于 [明气 Weather-MCP](https://github.com/shuowang-ai/Weather-MCP) 服务器，重新打包为独立技能。
 

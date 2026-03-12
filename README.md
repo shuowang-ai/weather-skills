@@ -13,7 +13,7 @@
 
 ---
 
-A collection of AI agent skills for querying weather data. Built for [Claude Code](https://claude.com/claude-code) and compatible with [ClawhHub](https://clawhub.ai).
+A collection of AI agent skills for querying weather data. Built for [Claude Code](https://claude.com/claude-code) and compatible with [ClawHub](https://clawhub.ai).
 
 KnowAir (明气) uses the [Caiyun Weather API](https://caiyunapp.com) under the hood to provide accurate weather data for locations worldwide, with the best coverage in China. Based on the [KnowAir Weather-MCP](https://github.com/shuowang-ai/Weather-MCP) server, repackaged as self-contained skills.
 
